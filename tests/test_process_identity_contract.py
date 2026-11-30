@@ -72,7 +72,7 @@ def test_contract_rejects_unsupported_major_version(
         ("pid", 0),
         ("opaque_start_token", ""),
         ("executable_identity", ""),
-        ("captured_at", datetime(2026, 7, 30)),  # noqa: DTZ001 - invalid fixture
+        ("captured_at", datetime(2026, 7, 30)),
     ],
 )
 def test_identity_rejects_untrustworthy_fields(
